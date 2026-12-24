@@ -395,6 +395,16 @@
       "url": "https://streamer5.brownrice.com/cam-images/skimonarchsundeck.jpg",
       "insecure": true
      }
+    ],
+    "snow_stake_sources": [
+     {
+      "type": "still",
+      "url": "https://assets1.webcam.io/w/z7Arw9/latest_hd.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://assets1.webcam.io/w/z7Arw9/latest.jpg"
+     }
     ]
    },
    {
@@ -410,6 +420,12 @@
       "type": "still",
       "url": "https://live9.brownrice.com/cam-images/breckenridge9.jpg"
      }
+    ],
+    "snow_stake_sources": [
+     {
+      "type": "still",
+      "url": "https://cache.snow.com/Mtncams/BreckSnowStake.jpg"
+     }
     ]
    },
    {
@@ -424,6 +440,16 @@
      {
       "type": "still",
       "url": "https://cbtv.tv/anonftp/WEATHER/screenID010.jpg"
+     }
+    ],
+    "snow_stake_sources": [
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/crestedbuttesnowstake"
+     },
+     {
+      "type": "still",
+      "url": "https://live9.brownrice.com/cam-images/crestedbuttesnowstake.jpg"
      }
     ]
    },
@@ -441,6 +467,16 @@
       "url": "https://cams.winterparkresort.com/best-western-cam.jpg"
      }
     ],
+    "snow_stake_sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/yj-5Q1vBMaA/maxresdefault_live.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/yj-5Q1vBMaA/hqdefault_live.jpg"
+     }
+    ],
     "note": "Forecast uses the Winter Park Resort base. The resort's webcam looks over the town of Winter Park."
    },
    {
@@ -456,6 +492,12 @@
       "type": "still",
       "url": "https://cams.skiloveland.com/lsacams/basindeck/basindeck.jpg"
      },
+     {
+      "type": "still",
+      "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
+     }
+    ],
+    "snow_stake_sources": [
      {
       "type": "still",
       "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"

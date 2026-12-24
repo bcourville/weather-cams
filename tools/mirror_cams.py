@@ -117,6 +117,15 @@ def grab_page(src):
 GRABBERS = {"still": grab_still, "hls": grab_hls, "youtube": grab_youtube, "page": grab_page}
 
 
+def configured_cameras(cfg):
+    for group, places in cfg["groups"].items():
+        for place in places:
+            if sources := place.get("sources"):
+                yield place["id"], sources
+            if group == "ski" and (stakes := place.get("snow_stake_sources")):
+                yield place["id"] + "-snow-stake", stakes
+
+
 def main(cfg_path, out_dir):
     cfg = json.load(open(cfg_path))
     os.makedirs(out_dir, exist_ok=True)
@@ -127,44 +136,40 @@ def main(cfg_path, out_dir):
         old = {}
     now = int(time.time())
     status, ok_n, total = {}, 0, 0
-    for group, places in cfg["groups"].items():
-        for p in places:
-            pid, srcs = p["id"], p.get("sources", [])
-            if not srcs:
-                continue
-            total += 1
-            jpg_path = os.path.join(out_dir, pid + ".jpg")
-            errors, used = [], None
-            for i, src in enumerate(srcs):
-                t = src.get("type", "still")
-                try:
-                    data = GRABBERS[t](src)
-                    tmp = jpg_path + ".tmp"
-                    with open(tmp, "wb") as f:
-                        f.write(data)
-                    os.replace(tmp, jpg_path)
-                    used = i
-                    status[pid] = {"ok": True, "source": i, "type": t, "bytes": len(data), "last_ok": now}
-                    break
-                except Exception as e:  # keep going: next source
-                    msg = getattr(e, "stderr", None)
-                    if isinstance(msg, bytes):
-                        msg = msg.decode(errors="replace")
-                    errors.append(f"source {i} ({t}): {type(e).__name__}: {(msg or str(e))[:160]}".strip())
-            if used is None:
-                prev = old.get(pid, {})
-                last_ok = prev.get("last_ok", 0)
-                stale = (now - last_ok) > MAX_AGE_H * 3600
-                if stale and os.path.exists(jpg_path):
-                    os.remove(jpg_path)
-                status[pid] = {"ok": False, "last_ok": last_ok, "errors": errors,
-                               "removed_stale": bool(stale)}
-                print(f"FAIL {pid}: " + " | ".join(errors))
-            else:
-                ok_n += 1
-                print(f"ok   {pid}: source {used} ({status[pid]['type']}), {status[pid]['bytes']} bytes")
-                for e in errors:                       # earlier sources that failed before this one worked
-                    print(f"       skipped: {e}")
+    for pid, srcs in configured_cameras(cfg):
+        total += 1
+        jpg_path = os.path.join(out_dir, pid + ".jpg")
+        errors, used = [], None
+        for i, src in enumerate(srcs):
+            t = src.get("type", "still")
+            try:
+                data = GRABBERS[t](src)
+                tmp = jpg_path + ".tmp"
+                with open(tmp, "wb") as f:
+                    f.write(data)
+                os.replace(tmp, jpg_path)
+                used = i
+                status[pid] = {"ok": True, "source": i, "type": t, "bytes": len(data), "last_ok": now}
+                break
+            except Exception as e:  # keep going: next source
+                msg = getattr(e, "stderr", None)
+                if isinstance(msg, bytes):
+                    msg = msg.decode(errors="replace")
+                errors.append(f"source {i} ({t}): {type(e).__name__}: {(msg or str(e))[:160]}".strip())
+        if used is None:
+            prev = old.get(pid, {})
+            last_ok = prev.get("last_ok", 0)
+            stale = (now - last_ok) > MAX_AGE_H * 3600
+            if stale and os.path.exists(jpg_path):
+                os.remove(jpg_path)
+            status[pid] = {"ok": False, "last_ok": last_ok, "errors": errors,
+                           "removed_stale": bool(stale)}
+            print(f"FAIL {pid}: " + " | ".join(errors))
+        else:
+            ok_n += 1
+            print(f"ok   {pid}: source {used} ({status[pid]['type']}), {status[pid]['bytes']} bytes")
+            for e in errors:                       # earlier sources that failed before this one worked
+                print(f"       skipped: {e}")
     status["_run"] = {"time": now, "ok": ok_n, "total": total}
     with open(status_path, "w") as f:
         json.dump(status, f, indent=1)
