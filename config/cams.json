@@ -4,34 +4,40 @@
  "groups": {
   "fam": [
    {
-    "id": "kiruna",
-    "name": "Kiruna",
-    "country": "Sweden",
-    "lat": 67.8558,
-    "lon": 20.2253,
+    "id": "cape-cod",
+    "name": "Cape Cod",
+    "country": "MA",
+    "lat": 41.8918,
+    "lon": -69.9611,
     "elev": null,
-    "radius": 0.3,
+    "radius": 0.1,
     "sources": [
      {
       "type": "still",
-      "url": "http://www.reservoirproduction.se/destination/Images/latest.jpg"
+      "url": "https://cmgp-coastcam.s3.us-west-2.amazonaws.com/cameras/caco-05/latest/c2.snap.jpg"
      }
-    ]
+    ],
+    "note": "Cape Cod weather at Marconi Beach, Wellfleet. USGS CoastCam east-facing beach snapshot; see https://www.usgs.gov/media/webcams/marconi-beach-video-camera-2-snapshot ."
    },
    {
-    "id": "greeley",
-    "name": "Greeley",
-    "country": "USA",
-    "lat": 40.4233,
-    "lon": -104.7091,
+    "id": "boston",
+    "name": "Boston",
+    "country": "MA",
+    "lat": 42.3581,
+    "lon": -71.0636,
     "elev": null,
-    "radius": 0.15,
+    "radius": 0.1,
     "sources": [
      {
       "type": "still",
-      "url": "https://liveviewstorage120914.blob.core.windows.net/liveview-storage/image.jpg"
+      "url": "https://www.nps.gov/webcams-bost/se-ts.jpeg"
+     },
+     {
+      "type": "still",
+      "url": "https://www.nps.gov/webcams-bost/north-001.jpeg"
      }
-    ]
+    ],
+    "note": "National Park Service downtown skyline cameras at Bunker Hill Monument (south) and Dorchester Heights Monument (north); see https://www.nps.gov/bost/learn/photosmultimedia/webcams.htm ."
    },
    {
     "id": "pikes-peak",
