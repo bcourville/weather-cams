@@ -1,26 +1,24 @@
-# Every 5 minutes: fetch each camera listed in config/cams.json, turn it into a
+# Every 15 minutes: fetch each camera listed in config/cams.json, turn it into a
 # baseline JPEG, and publish the results as a single commit on the "cams" branch.
 # Devices download https://raw.githubusercontent.com/<you>/<repo>/cams/<id>.jpg
 name: Mirror cameras
 on:
   schedule:
-    - cron: "7-59/15 * * * *"   # backup restart; the job normally re-triggers itself every 5 minutes
+    - cron: "7-59/15 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["config/cams.json", "tools/mirror_cams.py", ".github/workflows/cams.yml"]
+    paths: ["config/cams.json", "tools/mirror_cams.py", "tools/requirements.txt", ".github/workflows/cams.yml"]
 permissions:
   contents: write
-  actions: write      # lets a run start the next one
 concurrency:
   group: mirror-cams
   cancel-in-progress: false
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
-      - run: echo "START=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -49,15 +47,3 @@ jobs:
           git commit -q -m "cameras $(date -u +%Y-%m-%dT%H:%MZ)"
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git push -q -f origin cams
-      - name: Start the next run in about 5 minutes
-        # GitHub's own cron is unreliable at 5-minute intervals, so each run schedules the next.
-        # "concurrency" keeps at most one run waiting, so duplicate chains collapse into one.
-        if: always() && github.event_name != 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          elapsed=$(( $(date +%s) - START ))
-          delay=$(( 300 - elapsed ))
-          [ "$delay" -lt 20 ] && delay=20
-          sleep "$delay"
-          gh workflow run cams.yml --ref "${{ github.event.repository.default_branch }}"
