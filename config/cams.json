@@ -428,25 +428,40 @@
     ]
    },
    {
-    "id": "telluride",
-    "name": "Telluride",
+    "id": "winter-park",
+    "name": "Winter Park",
     "country": "CO",
-    "lat": 37.9306,
-    "lon": -107.8483,
-    "elev": 2900,
-    "radius": 0.03,
+    "lat": 39.88694,
+    "lon": -105.7625,
+    "elev": 2743,
+    "radius": 0.05,
     "sources": [
      {
       "type": "still",
-      "url": "https://g1.ipcamlive.com/player/snapshot.php?alias=jointpoint",
-      "unverified": true
+      "url": "https://cams.winterparkresort.com/best-western-cam.jpg"
+     }
+    ],
+    "note": "Forecast uses the Winter Park Resort base. The resort's webcam looks over the town of Winter Park."
+   },
+   {
+    "id": "loveland",
+    "name": "Loveland",
+    "country": "CO",
+    "lat": 39.68,
+    "lon": -105.897,
+    "elev": 3292,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://cams.skiloveland.com/lsacams/basindeck/basindeck.jpg"
      },
      {
       "type": "still",
-      "url": "https://tellurideskiresort.com/wp-content/uploads/tweb/00/top9.jpg"
+      "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
      }
     ],
-    "note": "See Forever cam (ipcamlive alias jointpoint, from tellurideskiresort.com/webcams/see-forever-webcam/); Top of Lift 9 still is the fallback."
+    "note": "Forecast uses the Loveland Basin base at Loveland Ski Area. Official Basin Deck webcam with the snow stake as fallback."
    }
   ],
   "other": []
