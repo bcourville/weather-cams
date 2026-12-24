@@ -348,6 +348,30 @@
       "unverified": true
      }
     ]
+   },
+   {
+    "id": "kilauea-volcano",
+    "name": "Kilauea Volcano",
+    "country": "HI",
+    "lat": 19.421,
+    "lon": -155.287,
+    "elev": 1222,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://volcanoes.usgs.gov/observatories/hvo/cams/V1cam/images/M.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://volcanoes.usgs.gov/cams/V2cam/images/M.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://volcanoes.usgs.gov/observatories/hvo/cams/F1cam/images/M.jpg"
+     }
+    ],
+    "note": "USGS Hawaiian Volcano Observatory summit webcams: west crater (V1cam), east crater (V2cam), and thermal (F1cam). Summit location and elevation from https://www.usgs.gov/volcanoes/kilauea/ ."
    }
   ],
   "ski": [
@@ -379,21 +403,6 @@
      {
       "type": "still",
       "url": "https://live9.brownrice.com/cam-images/breckenridge9.jpg"
-     }
-    ]
-   },
-   {
-    "id": "keystone",
-    "name": "Keystone",
-    "country": "CO",
-    "lat": 39.6069,
-    "lon": -105.9437,
-    "elev": 2900,
-    "radius": 0.05,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://live9.brownrice.com/cam-images/keystonenorthpeak.jpg"
      }
     ]
    },
