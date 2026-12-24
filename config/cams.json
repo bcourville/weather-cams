@@ -408,6 +408,32 @@
     ]
    },
    {
+    "id": "loveland",
+    "name": "Loveland",
+    "country": "CO",
+    "lat": 39.68,
+    "lon": -105.897,
+    "elev": 3292,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://cams.skiloveland.com/lsacams/basindeck/basindeck.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
+     }
+    ],
+    "snow_stake_sources": [
+     {
+      "type": "still",
+      "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
+     }
+    ],
+    "note": "Forecast uses the Loveland Basin base at Loveland Ski Area. Official Basin Deck webcam with the snow stake as fallback."
+   },
+   {
     "id": "breckenridge",
     "name": "Breckenridge",
     "country": "CO",
@@ -478,32 +504,6 @@
      }
     ],
     "note": "Forecast uses the Winter Park Resort base. The resort's webcam looks over the town of Winter Park."
-   },
-   {
-    "id": "loveland",
-    "name": "Loveland",
-    "country": "CO",
-    "lat": 39.68,
-    "lon": -105.897,
-    "elev": 3292,
-    "radius": 0.05,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://cams.skiloveland.com/lsacams/basindeck/basindeck.jpg"
-     },
-     {
-      "type": "still",
-      "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
-     }
-    ],
-    "snow_stake_sources": [
-     {
-      "type": "still",
-      "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
-     }
-    ],
-    "note": "Forecast uses the Loveland Basin base at Loveland Ski Area. Official Basin Deck webcam with the snow stake as fallback."
    },
    {
     "id": "copper-mountain",
