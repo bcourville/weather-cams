@@ -104,86 +104,6 @@
     "note": "Elk Avenue. Sources in order: Nest/Dropcam public stream; ipcamlive stream (session address, may expire); ipcamlive snapshot (alias 5dcc7be5d5f02); CDOT highway cam."
    },
    {
-    "id": "telluride-town",
-    "name": "Telluride Town",
-    "country": "CO",
-    "lat": 37.9375,
-    "lon": -107.8123,
-    "elev": 2667,
-    "radius": 0.02,
-    "sources": [
-     {
-      "type": "hls",
-      "url": "https://vstream.command.verkada.com/filter/transcode/v2_c68e2169827d56db8aaa66ded1b98a38/a7b6ed06-9bc2-4b4a-ae88-e81f6fd52a73/high_res/livevideo.m3u8",
-      "referer": "https://townofmountainvillage.com/",
-      "unverified": true
-     },
-     {
-      "type": "hls",
-      "url": "https://vstream.command.verkada.com/filter/transcode/v2_c68e2169827d56db8aaa66ded1b98a38/a7b6ed06-9bc2-4b4a-ae88-e81f6fd52a73/low_res/livevideo.m3u8",
-      "referer": "https://townofmountainvillage.com/",
-      "unverified": true
-     },
-     {
-      "type": "page",
-      "url": "https://townofmountainvillage.com/webcams/",
-      "selector": "iframe[src*=\"79777fa6\"]",
-      "wait": 15,
-      "unverified": true
-     },
-     {
-      "type": "still",
-      "url": "https://cocam.carsprogram.org/Cellular/145S07055CAM1RHS-N.jpg"
-     }
-    ],
-    "note": "Telluride Station gondola camera (Verkada embed from townofmountainvillage.com/webcams): direct stream, then the embed on its own page via a headless browser, then the CDOT Lawson Hill highway cam. Gondola closed for maintenance until Nov 19."
-   },
-   {
-    "id": "bar-harbor",
-    "name": "Bar Harbor",
-    "country": "ME",
-    "lat": 44.3876,
-    "lon": -68.2039,
-    "elev": null,
-    "radius": 0.12,
-    "sources": [
-     {
-      "type": "hls",
-      "url": "https://east.hdrelay.io/live/cam_geddys___bar_harbor_1794419766210/index.m3u8",
-      "referer": "https://geddys.com/",
-      "unverified": true
-     },
-     {
-      "type": "page",
-      "url": "https://watch.hdrelay.io/player.html?cam=cam_geddys___bar_harbor_1794419766210&profile=p_mwcg9ed8npy3&sig=8ccefebc570858c806b43528&exp=1952108778332&dom=",
-      "wait": 12,
-      "unverified": true
-     },
-     {
-      "type": "still",
-      "url": "https://barharborcam.com/webcams/jordanpond/jordanpond.jpg"
-     }
-    ],
-    "note": "Geddy's harbor cam: direct HD Relay stream first, then the signed player page in a headless browser, then the Jordan Pond still."
-   },
-   {
-    "id": "cloudcroft",
-    "name": "Cloudcroft",
-    "country": "NM",
-    "lat": 32.954,
-    "lon": -105.7439,
-    "elev": null,
-    "radius": 0.1,
-    "sources": [
-     {
-      "type": "hls",
-      "url": "https://s94.ipcamlive.com/streams/5eeqclvbxvr4y8odo/stream.m3u8",
-      "unverified": true
-     }
-    ],
-    "note": "Cloudcroft: ipcamlive stream address copied from the browser (a session address, may expire; a snapshot.php?alias=... source is more durable)."
-   },
-   {
     "id": "santa-fe",
     "name": "Santa Fe",
     "country": "NM",
@@ -199,90 +119,6 @@
      }
     ],
     "note": "This is the Santa Fe Railyard cam (player.brownrice.com/embed/barkerrealty1)."
-   },
-   {
-    "id": "point-reyes",
-    "name": "Point Reyes",
-    "country": "CA",
-    "lat": 38.0689,
-    "lon": -122.8069,
-    "elev": null,
-    "radius": 0.1,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://www.nps.gov/featurecontent/ard/webcams/images/pore.jpg"
-     }
-    ]
-   },
-   {
-    "id": "portland-me",
-    "name": "Portland",
-    "country": "ME",
-    "lat": 43.6591,
-    "lon": -70.2568,
-    "elev": null,
-    "radius": 0.15,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/rArvNLNmhOo/maxresdefault_live.jpg",
-      "unverified": true
-     },
-     {
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=rArvNLNmhOo",
-      "unverified": true
-     },
-     {
-      "type": "page",
-      "url": "https://www.youtube.com/embed/rArvNLNmhOo?autoplay=1&mute=1&controls=0",
-      "wait": 12,
-      "unverified": true
-     },
-     {
-      "type": "still",
-      "url": "https://www.maineturnpike.com/cameras/Exit%2047.jpg"
-     }
-    ],
-    "note": "First source is the liveworldwebcams Portland YouTube stream; second is a Maine Turnpike cam."
-   },
-   {
-    "id": "vancouver",
-    "name": "Vancouver",
-    "country": "BC",
-    "lat": 49.2827,
-    "lon": -123.1207,
-    "elev": null,
-    "radius": 0.1,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/rxyNjFKwzJA/maxresdefault_live.jpg",
-      "unverified": true
-     },
-     {
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=rxyNjFKwzJA",
-      "unverified": true
-     },
-     {
-      "type": "page",
-      "url": "https://www.youtube.com/embed/rxyNjFKwzJA?autoplay=1&mute=1&controls=0",
-      "wait": 12,
-      "unverified": true
-     },
-     {
-      "type": "still",
-      "url": "https://cdn.skylinewebcams.com/live5590.jpg",
-      "unverified": true
-     },
-     {
-      "type": "still",
-      "url": "https://trafficcams.vancouver.ca/cameraimages/GranvilleNorth_Georgia.jpg"
-     }
-    ],
-    "note": "First source is the Port of Vancouver webcam (vancouver-webcams.com YouTube stream); then a guessed SkylineWebcams snapshot; then a city traffic cam."
    },
    {
     "id": "mount-washington",
@@ -338,22 +174,6 @@
      }
     ],
     "note": "The Austonian camera (BrownRice). The still is a guess at their snapshot address; the stream is the real one."
-   },
-   {
-    "id": "berkeley",
-    "name": "Berkeley",
-    "country": "CA",
-    "lat": 37.8715,
-    "lon": -122.273,
-    "elev": null,
-    "radius": 0.08,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://pub-70a20cacc0a242598aca5c5cdc051df5.r2.dev/images/newview.jpg",
-      "unverified": true
-     }
-    ]
    },
    {
     "id": "kilauea-volcano",
