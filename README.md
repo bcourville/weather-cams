@@ -5,7 +5,7 @@ Shared place list and webcam feeds for the ESP32 weather stations. One file, `co
 ## Setup
 1. Create a **public** repo called `weather-cams` and push this folder to it (public keeps scheduled runs free and the picture links simple).
 2. Repo **Settings -> Actions -> General -> Workflow permissions -> Read and write**.
-3. **Actions** tab -> **Mirror cameras** -> **Run workflow**. It then runs every 15 minutes (GitHub may be a few minutes late). The workflow uses GitHub-hosted Ubuntu runners, so a separate machine is not needed.
+3. **Actions** tab -> **Mirror cameras** -> **Run workflow**. It is scheduled every 5 minutes (GitHub may delay runs, and a slow camera capture can delay the next run). The workflow uses GitHub-hosted Ubuntu runners, so a separate machine is not needed.
 4. Open the finished run: the log shows `ok` or `FAIL` with the reason for each camera. The `cams` branch gets one JPEG per place plus `status.json`.
 5. In each device's firmware set `CAMS_REPO` to `your-user/weather-cams`.
 
