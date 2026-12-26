@@ -1,0 +1,154 @@
+{
+ "cape-cod": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 34477,
+  "last_ok": 1798266782
+ },
+ "boston": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 161877,
+  "last_ok": 1798266782
+ },
+ "pikes-peak": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 182052,
+  "last_ok": 1798266782
+ },
+ "colorado-springs": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 201499,
+  "last_ok": 1798266782
+ },
+ "crested-butte-town": {
+  "ok": true,
+  "source": 0,
+  "type": "hls",
+  "bytes": 63565,
+  "last_ok": 1798266782
+ },
+ "santa-fe": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 75570,
+  "last_ok": 1798266782
+ },
+ "mount-washington": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 130552,
+  "last_ok": 1798266782
+ },
+ "austin": {
+  "ok": true,
+  "source": 0,
+  "type": "hls",
+  "bytes": 147383,
+  "last_ok": 1798266782
+ },
+ "kilauea-volcano": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 38807,
+  "last_ok": 1798266782
+ },
+ "monarch": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 84049,
+  "last_ok": 1798266782
+ },
+ "monarch-snow-stake": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 124258,
+  "last_ok": 1798266782
+ },
+ "loveland": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 156648,
+  "last_ok": 1798266782
+ },
+ "loveland-snow-stake": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 75389,
+  "last_ok": 1798266782
+ },
+ "breckenridge": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 41343,
+  "last_ok": 1798266782
+ },
+ "breckenridge-snow-stake": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 220053,
+  "last_ok": 1798266782
+ },
+ "crested-butte": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 41130,
+  "last_ok": 1798266782
+ },
+ "crested-butte-snow-stake": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 76505,
+  "last_ok": 1798266782
+ },
+ "winter-park": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 138001,
+  "last_ok": 1798266782
+ },
+ "winter-park-snow-stake": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 93966,
+  "last_ok": 1798266782
+ },
+ "copper-mountain": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 307912,
+  "last_ok": 1798266782
+ },
+ "copper-mountain-snow-stake": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 64102,
+  "last_ok": 1798266782
+ },
+ "_run": {
+  "time": 1798266782,
+  "ok": 21,
+  "total": 21
+ }
+}
