@@ -350,6 +350,32 @@
      }
     ],
     "note": "Forecast uses the resort base elevation. Aerie and Center Village views and the current snow stake image are from https://www.coppercolorado.com/the-mountain/webcams/."
+   },
+   {
+    "id": "ski-cooper",
+    "name": "Ski Cooper",
+    "country": "CO",
+    "lat": 39.36,
+    "lon": -106.302,
+    "elev": 3200,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "hls",
+      "url": "https://skicooper.com:8443/top_mtn/index.m3u8"
+     },
+     {
+      "type": "hls",
+      "url": "https://skicooper.com:8443/ridge/index.m3u8"
+     }
+    ],
+    "snow_stake_sources": [
+     {
+      "type": "hls",
+      "url": "https://skicooper.com:8443/stake/index.m3u8"
+     }
+    ],
+    "note": "Forecast uses the resort base elevation. Mountain and snow stake streams are from https://www.skicooper.com/weather-webcams/."
    }
   ],
   "other": []
