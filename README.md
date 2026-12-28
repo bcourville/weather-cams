@@ -10,6 +10,8 @@ Shared place list and webcam feeds for the ESP32 weather stations. One file, `co
 5. In each device's firmware set `CAMS_REPO` to `your-user/weather-cams`.
 
 ## The config file
+
+The mirror checks [SkiCentral's Colorado report](https://www.skicentral.com/colorado-skireport.html) at most once every 30 minutes. For supported ski resort IDs, `status.json` contains open and total trail counts under `_trails.reports`. Each record includes the source report time in Unix seconds. A failed check keeps the prior report for up to 36 hours from that time. Add new resort IDs and their report names to `tools/trail_reports.py`.
 Groups: `fam`, `fav`, `ski`, `other` (menu order = file order). Each place:
 
     {"id":"pikes-peak","name":"Pikes Peak","country":"USA","lat":38.8405,"lon":-105.0443,

@@ -12,6 +12,7 @@ import io, json, os, shutil, subprocess, sys, tempfile, time
 import requests
 import urllib3
 from PIL import Image, ImageStat
+from trail_reports import update_reports
 
 MAX_AGE_H = 24
 MAX_SIDE = 1280          # downscale only; the device resizes to 800x480 itself
@@ -170,6 +171,7 @@ def main(cfg_path, out_dir):
             print(f"ok   {pid}: source {used} ({status[pid]['type']}), {status[pid]['bytes']} bytes")
             for e in errors:                       # earlier sources that failed before this one worked
                 print(f"       skipped: {e}")
+    status["_trails"] = update_reports(old.get("_trails", {}), cfg["groups"].get("ski", []), now)
     status["_run"] = {"time": now, "ok": ok_n, "total": total}
     with open(status_path, "w") as f:
         json.dump(status, f, indent=1)
