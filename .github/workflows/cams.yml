@@ -3,8 +3,6 @@
 # Devices download https://raw.githubusercontent.com/<you>/<repo>/cams/<id>.jpg
 name: Mirror cameras
 on:
-  schedule:
-    - cron: "2-59/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
