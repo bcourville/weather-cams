@@ -400,6 +400,32 @@
      }
     ],
     "note": "Forecast uses the resort base elevation. Base Area, Summit and Treasure Stoke Lift Line cameras are from https://wolfcreekski.com/webcams/."
+   },
+   {
+    "id": "purgatory",
+    "name": "Purgatory",
+    "country": "CO",
+    "lat": 37.62972,
+    "lon": -107.81444,
+    "elev": 2680,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/purgatoryparadise"
+     },
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/purgatoryraysridge"
+     }
+    ],
+    "snow_stake_sources": [
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/purgatorysnowstake1"
+     }
+    ],
+    "note": "Forecast uses the resort base elevation. Express Summit, Legends Summit and the unofficial snow stake cameras are from https://www.purgatory.ski/mountain/mountain-webcams/."
    }
   ],
   "other": []
