@@ -18,6 +18,7 @@ RESORTS = {
     "winter-park": "Winter Park",
     "copper-mountain": "Copper Mountain Resort",
     "ski-cooper": "Ski Cooper",
+    "wolf-creek": "Wolf Creek",
 }
 
 

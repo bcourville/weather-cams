@@ -376,6 +376,30 @@
      }
     ],
     "note": "Forecast uses the resort base elevation. Mountain and snow stake streams are from https://www.skicooper.com/weather-webcams/."
+   },
+   {
+    "id": "wolf-creek",
+    "name": "Wolf Creek",
+    "country": "CO",
+    "lat": 37.47222,
+    "lon": -106.79333,
+    "elev": 3140,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/wolfcreektreasure"
+     },
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/wolfcreeksummit"
+     },
+     {
+      "type": "still",
+      "url": "https://player.brownrice.com/snapshot/wolfcreektresurlift"
+     }
+    ],
+    "note": "Forecast uses the resort base elevation. Base Area, Summit and Treasure Stoke Lift Line cameras are from https://wolfcreekski.com/webcams/."
    }
   ],
   "other": []
