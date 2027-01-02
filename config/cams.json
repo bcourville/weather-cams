@@ -205,9 +205,9 @@
     "id": "monarch",
     "name": "Monarch",
     "country": "CO",
-    "lat": 38.5122,
-    "lon": -106.3322,
-    "elev": 3300,
+    "lat": 38.5098,
+    "lon": -106.3425,
+    "elev": 3425,
     "radius": 0.05,
     "sources": [
      {
@@ -231,9 +231,9 @@
     "id": "loveland",
     "name": "Loveland",
     "country": "CO",
-    "lat": 39.68,
-    "lon": -105.897,
-    "elev": 3292,
+    "lat": 39.6744,
+    "lon": -105.9031,
+    "elev": 3473,
     "radius": 0.05,
     "sources": [
      {
@@ -251,15 +251,15 @@
       "url": "https://cams.skiloveland.com/snowcam/snowcam.jpg"
      }
     ],
-    "note": "Forecast uses the Loveland Basin base at Loveland Ski Area. Official Basin Deck webcam with the snow stake as fallback."
+    "note": "Official Basin Deck webcam with the snow stake as fallback."
    },
    {
     "id": "breckenridge",
     "name": "Breckenridge",
     "country": "CO",
-    "lat": 39.4817,
-    "lon": -106.0384,
-    "elev": 3000,
+    "lat": 39.4731,
+    "lon": -106.0882,
+    "elev": 3458,
     "radius": 0.05,
     "sources": [
      {
@@ -278,9 +278,9 @@
     "id": "crested-butte",
     "name": "Crested Butte",
     "country": "CO",
-    "lat": 38.8991,
-    "lon": -106.9656,
-    "elev": 2800,
+    "lat": 38.8958,
+    "lon": -106.9492,
+    "elev": 3133,
     "radius": 0.03,
     "sources": [
      {
@@ -303,9 +303,9 @@
     "id": "winter-park",
     "name": "Winter Park",
     "country": "CO",
-    "lat": 39.88694,
-    "lon": -105.7625,
-    "elev": 2743,
+    "lat": 39.8631,
+    "lon": -105.7736,
+    "elev": 3359,
     "radius": 0.05,
     "sources": [
      {
@@ -323,15 +323,15 @@
       "url": "https://i.ytimg.com/vi/yj-5Q1vBMaA/hqdefault_live.jpg"
      }
     ],
-    "note": "Forecast uses the Winter Park Resort base. The resort's webcam looks over the town of Winter Park."
+    "note": "The resort's webcam looks over the town of Winter Park."
    },
    {
     "id": "copper-mountain",
     "name": "Copper Mountain",
     "country": "CO",
-    "lat": 39.50167,
-    "lon": -106.15639,
-    "elev": 2960,
+    "lat": 39.4807,
+    "lon": -106.1592,
+    "elev": 3431,
     "radius": 0.05,
     "sources": [
      {
@@ -349,15 +349,15 @@
       "url": "https://img.hdrelay.com/frames/fb469125-f1f3-459f-aeb4-98cb674e395f/default/last.jpg"
      }
     ],
-    "note": "Forecast uses the resort base elevation. Aerie and Center Village views and the current snow stake image are from https://www.coppercolorado.com/the-mountain/webcams/."
+    "note": "Aerie and Center Village views and the current snow stake image are from https://www.coppercolorado.com/the-mountain/webcams/."
    },
    {
     "id": "ski-cooper",
     "name": "Ski Cooper",
     "country": "CO",
-    "lat": 39.36,
-    "lon": -106.302,
-    "elev": 3200,
+    "lat": 39.3552,
+    "lon": -106.2874,
+    "elev": 3485,
     "radius": 0.05,
     "sources": [
      {
@@ -375,15 +375,15 @@
       "url": "https://skicooper.com:8443/stake/index.m3u8"
      }
     ],
-    "note": "Forecast uses the resort base elevation. Mountain and snow stake streams are from https://www.skicooper.com/weather-webcams/."
+    "note": "Mountain and snow stake streams are from https://www.skicooper.com/weather-webcams/."
    },
    {
     "id": "wolf-creek",
     "name": "Wolf Creek",
     "country": "CO",
-    "lat": 37.47222,
-    "lon": -106.79333,
-    "elev": 3140,
+    "lat": 37.4645,
+    "lon": -106.7926,
+    "elev": 3359,
     "radius": 0.05,
     "sources": [
      {
@@ -399,15 +399,15 @@
       "url": "https://player.brownrice.com/snapshot/wolfcreektresurlift"
      }
     ],
-    "note": "Forecast uses the resort base elevation. Base Area, Summit and Treasure Stoke Lift Line cameras are from https://wolfcreekski.com/webcams/."
+    "note": "Base Area, Summit and Treasure Stoke Lift Line cameras are from https://wolfcreekski.com/webcams/."
    },
    {
     "id": "purgatory",
     "name": "Purgatory",
     "country": "CO",
-    "lat": 37.62972,
-    "lon": -107.81444,
-    "elev": 2680,
+    "lat": 37.6227,
+    "lon": -107.838,
+    "elev": 3144,
     "radius": 0.05,
     "sources": [
      {
@@ -425,7 +425,7 @@
       "url": "https://player.brownrice.com/snapshot/purgatorysnowstake1"
      }
     ],
-    "note": "Forecast uses the resort base elevation. Express Summit, Legends Summit and the unofficial snow stake cameras are from https://www.purgatory.ski/mountain/mountain-webcams/."
+    "note": "Express Summit, Legends Summit and the unofficial snow stake cameras are from https://www.purgatory.ski/mountain/mountain-webcams/."
    }
   ],
   "other": []
